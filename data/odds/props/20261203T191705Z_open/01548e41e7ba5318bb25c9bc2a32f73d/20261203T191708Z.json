@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-03T19:17:08.463904+00:00",
+  "status_code": 200,
+  "requests_remaining": 473,
+  "requests_used": 27,
+  "cost": 0,
+  "data": {
+    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-11T01:15:00Z",
+    "home_team": "New England Patriots",
+    "away_team": "Minnesota Vikings",
+    "bookmakers": []
+  }
+}

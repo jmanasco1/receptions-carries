@@ -1,0 +1,527 @@
+{
+  "fetched_at": "2026-12-03T19:17:06.514543+00:00",
+  "status_code": 200,
+  "requests_remaining": 492,
+  "requests_used": 8,
+  "cost": 2,
+  "data": {
+    "id": "b447fab53534af892f98a74eae26c1c6",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "home_team": "Cleveland Browns",
+    "away_team": "Cincinnati Bengals",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-03T19:16:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Ja'Marr Chase",
+                "price": 119,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "description": "Ja'Marr Chase",
+                "price": -152,
+                "point": 7.5
+              },
+              {
+                "name": "Over",
+                "description": "Chase Brown",
+                "price": -128,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Chase Brown",
+                "price": 101,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Dylan Sampson",
+                "price": 127,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Dylan Sampson",
+                "price": -163,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Samaje Perine",
+                "price": -116,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Samaje Perine",
+                "price": -110,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Quinshon Judkins",
+                "price": 126,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Quinshon Judkins",
+                "price": -161,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-03T19:16:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Quinshon Judkins",
+                "price": -120,
+                "point": 13.5
+              },
+              {
+                "name": "Under",
+                "description": "Quinshon Judkins",
+                "price": -107,
+                "point": 13.5
+              },
+              {
+                "name": "Over",
+                "description": "Chase Brown",
+                "price": -112,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "Chase Brown",
+                "price": -114,
+                "point": 11.5
+              },
+              {
+                "name": "Over",
+                "description": "Samaje Perine",
+                "price": -128,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "description": "Samaje Perine",
+                "price": 101,
+                "point": 8.5
+              },
+              {
+                "name": "Over",
+                "description": "Shedeur Sanders",
+                "price": 110,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Shedeur Sanders",
+                "price": -140,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Dylan Sampson",
+                "price": 114,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Dylan Sampson",
+                "price": -146,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Joe Burrow",
+                "price": 100,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Joe Burrow",
+                "price": -128,
+                "point": 3.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-03T19:16:42Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Tee Higgins",
+                "price": -106,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Tee Higgins",
+                "price": -125,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Mike Gesicki",
+                "price": 140,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Mike Gesicki",
+                "price": -188,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Ja'Marr Chase",
+                "price": -138,
+                "point": 6.5
+              },
+              {
+                "name": "Under",
+                "description": "Ja'Marr Chase",
+                "price": 104,
+                "point": 6.5
+              },
+              {
+                "name": "Over",
+                "description": "Samaje Perine",
+                "price": 102,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Samaje Perine",
+                "price": -136,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Quinshon Judkins",
+                "price": 116,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Quinshon Judkins",
+                "price": -154,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Dylan Sampson",
+                "price": 130,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Dylan Sampson",
+                "price": -174,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Chase Brown",
+                "price": -122,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Chase Brown",
+                "price": -108,
+                "point": 3.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-03T19:16:58Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Ja'Marr Chase",
+                "price": 109,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "description": "Ja'Marr Chase",
+                "price": -141,
+                "point": 7.5
+              },
+              {
+                "name": "Over",
+                "description": "Chase Brown",
+                "price": -114,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Chase Brown",
+                "price": -114,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Samaje Perine",
+                "price": -108,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Samaje Perine",
+                "price": -120,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Quinshon Judkins",
+                "price": 120,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Quinshon Judkins",
+                "price": -156,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Dylan Sampson",
+                "price": 134,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Dylan Sampson",
+                "price": -175,
+                "point": 3.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-03T19:16:58Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Dylan Sampson",
+                "price": 110,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Dylan Sampson",
+                "price": -143,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Shedeur Sanders",
+                "price": 112,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Shedeur Sanders",
+                "price": -145,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Quinshon Judkins",
+                "price": -123,
+                "point": 13.5
+              },
+              {
+                "name": "Under",
+                "description": "Quinshon Judkins",
+                "price": -104,
+                "point": 13.5
+              },
+              {
+                "name": "Over",
+                "description": "Samaje Perine",
+                "price": -128,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "description": "Samaje Perine",
+                "price": -101,
+                "point": 8.5
+              },
+              {
+                "name": "Over",
+                "description": "Chase Brown",
+                "price": -114,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "Chase Brown",
+                "price": -114,
+                "point": 11.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-03T19:16:36Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Samaje Perine",
+                "price": 102,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Chase Brown",
+                "price": -108,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Ja'Marr Chase",
+                "price": 102,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-03T19:16:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Samaje Perine",
+                "price": -105,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Samaje Perine",
+                "price": -125,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Chase Brown",
+                "price": -118,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Chase Brown",
+                "price": -111,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Dylan Sampson",
+                "price": -160,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Dylan Sampson",
+                "price": 120,
+                "point": 2.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-03T19:15:33Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Chase Brown",
+                "price": -130,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Chase Brown",
+                "price": 100,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Ja'Marr Chase",
+                "price": 120,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "description": "Ja'Marr Chase",
+                "price": -160,
+                "point": 7.5
+              },
+              {
+                "name": "Over",
+                "description": "Samaje Perine",
+                "price": -120,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Samaje Perine",
+                "price": -110,
+                "point": 1.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
