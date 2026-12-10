@@ -1,0 +1,635 @@
+{
+  "fetched_at": "2026-12-10T07:19:08.335870+00:00",
+  "status_code": 200,
+  "requests_remaining": 451,
+  "requests_used": 49,
+  "cost": 2,
+  "data": {
+    "id": "45203f985f8d1567ad19b0617dd267f8",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "Philadelphia Eagles",
+    "away_team": "Indianapolis Colts",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-10T07:18:52Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "DeVonta Smith",
+                "price": -127,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "DeVonta Smith",
+                "price": 100,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Warren",
+                "price": 129,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Warren",
+                "price": -165,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Makai Lemon",
+                "price": -105,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Makai Lemon",
+                "price": -122,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Darius Cooper",
+                "price": -145,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Darius Cooper",
+                "price": 113,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Jonathan Taylor",
+                "price": -138,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonathan Taylor",
+                "price": 108,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Laquon Treadwell",
+                "price": -156,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Laquon Treadwell",
+                "price": 122,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Saquon Barkley",
+                "price": 177,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Saquon Barkley",
+                "price": -229,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-10T07:18:52Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Jonathan Taylor",
+                "price": -111,
+                "point": 17.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonathan Taylor",
+                "price": -115,
+                "point": 17.5
+              },
+              {
+                "name": "Over",
+                "description": "Saquon Barkley",
+                "price": 103,
+                "point": 14.5
+              },
+              {
+                "name": "Under",
+                "description": "Saquon Barkley",
+                "price": -131,
+                "point": 14.5
+              },
+              {
+                "name": "Over",
+                "description": "Anthony Richardson",
+                "price": -124,
+                "point": 9.5
+              },
+              {
+                "name": "Under",
+                "description": "Anthony Richardson",
+                "price": -103,
+                "point": 9.5
+              },
+              {
+                "name": "Over",
+                "description": "Joe Milton",
+                "price": -101,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "Joe Milton",
+                "price": -126,
+                "point": 5.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-10T07:18:18Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Saquon Barkley",
+                "price": 182,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Saquon Barkley",
+                "price": -250,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Laquon Treadwell",
+                "price": 144,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Laquon Treadwell",
+                "price": -194,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Warren",
+                "price": 106,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Warren",
+                "price": -140,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Makai Lemon",
+                "price": -102,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Makai Lemon",
+                "price": -130,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Darius Cooper",
+                "price": -162,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Darius Cooper",
+                "price": 122,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Jonathan Taylor",
+                "price": -120,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonathan Taylor",
+                "price": -110,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "DeVonta Smith",
+                "price": -130,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "DeVonta Smith",
+                "price": -102,
+                "point": 5.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-10T07:18:14Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "DeVonta Smith",
+                "price": -125,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "DeVonta Smith",
+                "price": -103,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Warren",
+                "price": 117,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Warren",
+                "price": -152,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Laquon Treadwell",
+                "price": -161,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Laquon Treadwell",
+                "price": 124,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Saquon Barkley",
+                "price": 171,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Saquon Barkley",
+                "price": -227,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Makai Lemon",
+                "price": -111,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Makai Lemon",
+                "price": -116,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Jonathan Taylor",
+                "price": -149,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonathan Taylor",
+                "price": 115,
+                "point": 2.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-10T07:18:14Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Jonathan Taylor",
+                "price": -108,
+                "point": 17.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonathan Taylor",
+                "price": -120,
+                "point": 17.5
+              },
+              {
+                "name": "Over",
+                "description": "Joe Milton",
+                "price": -101,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "Joe Milton",
+                "price": -128,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Anthony Richardson",
+                "price": -110,
+                "point": 9.5
+              },
+              {
+                "name": "Under",
+                "description": "Anthony Richardson",
+                "price": -118,
+                "point": 9.5
+              },
+              {
+                "name": "Over",
+                "description": "Saquon Barkley",
+                "price": 103,
+                "point": 14.5
+              },
+              {
+                "name": "Under",
+                "description": "Saquon Barkley",
+                "price": -133,
+                "point": 14.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-10T07:18:50Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "DeVonta Smith",
+                "price": -141,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Laquon Treadwell",
+                "price": -148,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Jonathan Taylor",
+                "price": -150,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Saquon Barkley",
+                "price": 105,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Makai Lemon",
+                "price": -105,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Warren",
+                "price": 108,
+                "point": 4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-10T07:18:11Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "DeVonta Smith",
+                "price": -130,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "DeVonta Smith",
+                "price": -105,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Warren",
+                "price": 105,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Warren",
+                "price": -140,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Makai Lemon",
+                "price": -120,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Makai Lemon",
+                "price": -110,
+                "point": 3.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-10T07:18:15Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "DeVonta Smith",
+                "price": -130,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "DeVonta Smith",
+                "price": 100,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Jonathan Taylor",
+                "price": -145,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonathan Taylor",
+                "price": 110,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Laquon Treadwell",
+                "price": -160,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Laquon Treadwell",
+                "price": 120,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Makai Lemon",
+                "price": -105,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Makai Lemon",
+                "price": -125,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Saquon Barkley",
+                "price": 175,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Saquon Barkley",
+                "price": -240,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Warren",
+                "price": 130,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Warren",
+                "price": -170,
+                "point": 4.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-10T07:18:15Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Anthony Richardson",
+                "price": -125,
+                "point": 9.5
+              },
+              {
+                "name": "Under",
+                "description": "Anthony Richardson",
+                "price": -105,
+                "point": 9.5
+              },
+              {
+                "name": "Over",
+                "description": "Joe Milton",
+                "price": 100,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "Joe Milton",
+                "price": -130,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Jonathan Taylor",
+                "price": -110,
+                "point": 17.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonathan Taylor",
+                "price": -120,
+                "point": 17.5
+              },
+              {
+                "name": "Over",
+                "description": "Saquon Barkley",
+                "price": 105,
+                "point": 14.5
+              },
+              {
+                "name": "Under",
+                "description": "Saquon Barkley",
+                "price": -135,
+                "point": 14.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

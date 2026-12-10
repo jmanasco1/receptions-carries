@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-10T07:19:10.864275+00:00",
+  "status_code": 200,
+  "requests_remaining": 442,
+  "requests_used": 58,
+  "cost": 0,
+  "data": {
+    "id": "790af233087803c297861901ffa271d7",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-18T01:15:00Z",
+    "home_team": "Los Angeles Chargers",
+    "away_team": "San Francisco 49ers",
+    "bookmakers": []
+  }
+}
