@@ -1,0 +1,1127 @@
+{
+  "fetched_at": "2026-12-20T19:44:08.477461+00:00",
+  "status_code": 200,
+  "requests_remaining": 408,
+  "requests_used": 92,
+  "cost": 2,
+  "data": {
+    "id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-20T21:05:00Z",
+    "home_team": "Arizona Cardinals",
+    "away_team": "New York Jets",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-20T19:43:56Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Trey McBride",
+                "price": -110,
+                "point": 6.5
+              },
+              {
+                "name": "Under",
+                "description": "Trey McBride",
+                "price": -115,
+                "point": 6.5
+              },
+              {
+                "name": "Over",
+                "description": "Garrett Wilson",
+                "price": -128,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Garrett Wilson",
+                "price": 100,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Harrison Wallace III",
+                "price": -151,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Harrison Wallace III",
+                "price": 119,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Omar Cooper Jr.",
+                "price": -138,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Omar Cooper Jr.",
+                "price": 108,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Mason Taylor",
+                "price": -131,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Mason Taylor",
+                "price": 102,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Breece Hall",
+                "price": -116,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Breece Hall",
+                "price": -110,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Adonai Mitchell",
+                "price": 103,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Adonai Mitchell",
+                "price": -131,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Simi Fehoko",
+                "price": 142,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Simi Fehoko",
+                "price": -182,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Kenyon Sadiq",
+                "price": -139,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Kenyon Sadiq",
+                "price": 109,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Allgeier",
+                "price": -112,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Allgeier",
+                "price": -113,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Reggie Virgil",
+                "price": -106,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Reggie Virgil",
+                "price": -120,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Braelon Allen",
+                "price": 100,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Braelon Allen",
+                "price": -128,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Elijah Higgins",
+                "price": 143,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Elijah Higgins",
+                "price": -183,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-20T19:43:56Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Tyler Allgeier",
+                "price": -101,
+                "point": 14.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Allgeier",
+                "price": -126,
+                "point": 14.5
+              },
+              {
+                "name": "Over",
+                "description": "Braelon Allen",
+                "price": -117,
+                "point": 13.5
+              },
+              {
+                "name": "Under",
+                "description": "Braelon Allen",
+                "price": -109,
+                "point": 13.5
+              },
+              {
+                "name": "Over",
+                "description": "Breece Hall",
+                "price": -120,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "Breece Hall",
+                "price": -106,
+                "point": 11.5
+              },
+              {
+                "name": "Over",
+                "description": "Zonovan Knight",
+                "price": -104,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "description": "Zonovan Knight",
+                "price": -122,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-20T19:43:47Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Breece Hall",
+                "price": -128,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Breece Hall",
+                "price": -104,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Omar Cooper Jr.",
+                "price": -158,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Omar Cooper Jr.",
+                "price": 118,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Trey McBride",
+                "price": -106,
+                "point": 6.5
+              },
+              {
+                "name": "Under",
+                "description": "Trey McBride",
+                "price": -125,
+                "point": 6.5
+              },
+              {
+                "name": "Over",
+                "description": "Garrett Wilson",
+                "price": -125,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Garrett Wilson",
+                "price": -106,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Mason Taylor",
+                "price": -132,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Mason Taylor",
+                "price": 100,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Kenyon Sadiq",
+                "price": -130,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Kenyon Sadiq",
+                "price": -102,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Braelon Allen",
+                "price": 102,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Braelon Allen",
+                "price": -136,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Elijah Higgins",
+                "price": 148,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Elijah Higgins",
+                "price": -200,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Harrison Wallace III",
+                "price": 130,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Harrison Wallace III",
+                "price": -174,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Adonai Mitchell",
+                "price": -106,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Adonai Mitchell",
+                "price": -125,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Simi Fehoko",
+                "price": 134,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Simi Fehoko",
+                "price": -180,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Allgeier",
+                "price": -114,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Allgeier",
+                "price": -114,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Reggie Virgil",
+                "price": -118,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Reggie Virgil",
+                "price": -112,
+                "point": 1.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-20T19:43:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Kenyon Sadiq",
+                "price": -133,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Kenyon Sadiq",
+                "price": 103,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Mason Taylor",
+                "price": -123,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Mason Taylor",
+                "price": -105,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Harrison Wallace III",
+                "price": 130,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Harrison Wallace III",
+                "price": -169,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Braelon Allen",
+                "price": 102,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Braelon Allen",
+                "price": -132,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Reggie Virgil",
+                "price": -112,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Reggie Virgil",
+                "price": -115,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Garrett Wilson",
+                "price": -123,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Garrett Wilson",
+                "price": -104,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Omar Cooper Jr.",
+                "price": -152,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Omar Cooper Jr.",
+                "price": 116,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Breece Hall",
+                "price": -122,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Breece Hall",
+                "price": -106,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Simi Fehoko",
+                "price": 141,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Simi Fehoko",
+                "price": -185,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Adonai Mitchell",
+                "price": -105,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Adonai Mitchell",
+                "price": -123,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Trey McBride",
+                "price": -108,
+                "point": 6.5
+              },
+              {
+                "name": "Under",
+                "description": "Trey McBride",
+                "price": -120,
+                "point": 6.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Allgeier",
+                "price": -111,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Allgeier",
+                "price": -116,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-20T19:43:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Braelon Allen",
+                "price": -119,
+                "point": 13.5
+              },
+              {
+                "name": "Under",
+                "description": "Braelon Allen",
+                "price": -109,
+                "point": 13.5
+              },
+              {
+                "name": "Over",
+                "description": "Breece Hall",
+                "price": -130,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "Breece Hall",
+                "price": 100,
+                "point": 11.5
+              },
+              {
+                "name": "Over",
+                "description": "Zonovan Knight",
+                "price": -106,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "description": "Zonovan Knight",
+                "price": -122,
+                "point": 7.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Allgeier",
+                "price": -102,
+                "point": 14.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Allgeier",
+                "price": -127,
+                "point": 14.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-20T19:44:06Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Trey McBride",
+                "price": -110,
+                "point": 6.5
+              },
+              {
+                "name": "Over",
+                "description": "Reggie Virgil",
+                "price": -148,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Adonai Mitchell",
+                "price": -124,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Omar Cooper Jr.",
+                "price": -148,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Breece Hall",
+                "price": -129,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Braelon Allen",
+                "price": 100,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Garrett Wilson",
+                "price": -137,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Mason Taylor",
+                "price": -118,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Kenyon Sadiq",
+                "price": -136,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Harrison Wallace III",
+                "price": 118,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Simi Fehoko",
+                "price": -220,
+                "point": 1.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-20T19:44:06Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Breece Hall",
+                "price": -125,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Breece Hall",
+                "price": -105,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Reggie Virgil",
+                "price": -120,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Reggie Virgil",
+                "price": -110,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Braelon Allen",
+                "price": -105,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Braelon Allen",
+                "price": -125,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Garrett Wilson",
+                "price": -125,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Garrett Wilson",
+                "price": -105,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Kenyon Sadiq",
+                "price": -135,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Kenyon Sadiq",
+                "price": 100,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Trey McBride",
+                "price": -115,
+                "point": 6.5
+              },
+              {
+                "name": "Under",
+                "description": "Trey McBride",
+                "price": -115,
+                "point": 6.5
+              },
+              {
+                "name": "Over",
+                "description": "Harrison Wallace III",
+                "price": 125,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Harrison Wallace III",
+                "price": -165,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Mason Taylor",
+                "price": -110,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Mason Taylor",
+                "price": -120,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Adonai Mitchell",
+                "price": -110,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Adonai Mitchell",
+                "price": -120,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Omar Cooper Jr.",
+                "price": 150,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Omar Cooper Jr.",
+                "price": -200,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Allgeier",
+                "price": -110,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Allgeier",
+                "price": -120,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Elijah Higgins",
+                "price": 135,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Elijah Higgins",
+                "price": -185,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Simi Fehoko",
+                "price": -165,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Simi Fehoko",
+                "price": 125,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-20T19:44:06Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Breece Hall",
+                "price": -125,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "Breece Hall",
+                "price": -105,
+                "point": 11.5
+              },
+              {
+                "name": "Over",
+                "description": "Braelon Allen",
+                "price": 125,
+                "point": 14.5
+              },
+              {
+                "name": "Under",
+                "description": "Braelon Allen",
+                "price": -165,
+                "point": 14.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Allgeier",
+                "price": -105,
+                "point": 14.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Allgeier",
+                "price": -125,
+                "point": 14.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-20T19:43:05Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Adonai Mitchell",
+                "price": 105,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Adonai Mitchell",
+                "price": -135,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Braelon Allen",
+                "price": 100,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Braelon Allen",
+                "price": -130,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Breece Hall",
+                "price": -120,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Breece Hall",
+                "price": -110,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Elijah Higgins",
+                "price": 140,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Elijah Higgins",
+                "price": -185,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Garrett Wilson",
+                "price": -130,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Garrett Wilson",
+                "price": 100,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Harrison Wallace III",
+                "price": -150,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Harrison Wallace III",
+                "price": 115,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Kenyon Sadiq",
+                "price": -145,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Kenyon Sadiq",
+                "price": 110,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Mason Taylor",
+                "price": -130,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Mason Taylor",
+                "price": 100,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Omar Cooper Jr.",
+                "price": -145,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Omar Cooper Jr.",
+                "price": 110,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Reggie Virgil",
+                "price": -110,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Reggie Virgil",
+                "price": -120,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Simi Fehoko",
+                "price": 140,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Simi Fehoko",
+                "price": -185,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Trey McBride",
+                "price": -110,
+                "point": 6.5
+              },
+              {
+                "name": "Under",
+                "description": "Trey McBride",
+                "price": -120,
+                "point": 6.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Allgeier",
+                "price": -115,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Allgeier",
+                "price": -115,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-20T19:43:05Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Bam Knight",
+                "price": -105,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "description": "Bam Knight",
+                "price": -125,
+                "point": 7.5
+              },
+              {
+                "name": "Over",
+                "description": "Braelon Allen",
+                "price": -120,
+                "point": 13.5
+              },
+              {
+                "name": "Under",
+                "description": "Braelon Allen",
+                "price": -110,
+                "point": 13.5
+              },
+              {
+                "name": "Over",
+                "description": "Breece Hall",
+                "price": -120,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "Breece Hall",
+                "price": -110,
+                "point": 11.5
+              },
+              {
+                "name": "Over",
+                "description": "Tyler Allgeier",
+                "price": 100,
+                "point": 14.5
+              },
+              {
+                "name": "Under",
+                "description": "Tyler Allgeier",
+                "price": -130,
+                "point": 14.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
