@@ -1,0 +1,893 @@
+{
+  "fetched_at": "2026-12-23T22:31:19.877256+00:00",
+  "status_code": 200,
+  "requests_remaining": 398,
+  "requests_used": 102,
+  "cost": 2,
+  "data": {
+    "id": "2828c07018dfafbe96aba205809cc7ac",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-25T18:00:00Z",
+    "home_team": "Chicago Bears",
+    "away_team": "Green Bay Packers",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-23T22:29:38Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Matthew Golden",
+                "price": 123,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "Matthew Golden",
+                "price": -157,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Christian Watson",
+                "price": -138,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Christian Watson",
+                "price": 108,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Luther Burden III",
+                "price": -115,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Luther Burden III",
+                "price": -111,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Rome Odunze",
+                "price": -154,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Rome Odunze",
+                "price": 120,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Colston Loveland",
+                "price": -107,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Colston Loveland",
+                "price": -119,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Savion Williams",
+                "price": 121,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Savion Williams",
+                "price": -155,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Josh Jacobs",
+                "price": -165,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Josh Jacobs",
+                "price": 129,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Kalif Raymond",
+                "price": -129,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Kalif Raymond",
+                "price": 101,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "D'Andre Swift",
+                "price": 105,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "D'Andre Swift",
+                "price": -134,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Chris Brooks",
+                "price": -128,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Chris Brooks",
+                "price": 100,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Jonnu Smith",
+                "price": -121,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonnu Smith",
+                "price": -105,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Kyle Monangai",
+                "price": 168,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Kyle Monangai",
+                "price": -217,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Zavion Thomas",
+                "price": -208,
+                "point": 0.5
+              },
+              {
+                "name": "Under",
+                "description": "Zavion Thomas",
+                "price": 162,
+                "point": 0.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-23T22:29:38Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Josh Jacobs",
+                "price": -126,
+                "point": 15.5
+              },
+              {
+                "name": "Under",
+                "description": "Josh Jacobs",
+                "price": -101,
+                "point": 15.5
+              },
+              {
+                "name": "Over",
+                "description": "D'Andre Swift",
+                "price": -131,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "D'Andre Swift",
+                "price": 102,
+                "point": 11.5
+              },
+              {
+                "name": "Over",
+                "description": "Kyle Monangai",
+                "price": 107,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "Kyle Monangai",
+                "price": -137,
+                "point": 11.5
+              },
+              {
+                "name": "Over",
+                "description": "Caleb Williams",
+                "price": 119,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Caleb Williams",
+                "price": -152,
+                "point": 4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-23T22:30:53Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Kyle Monangai",
+                "price": 154,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Kyle Monangai",
+                "price": -210,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Chris Brooks",
+                "price": -128,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Chris Brooks",
+                "price": -104,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Savion Williams",
+                "price": -205,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Savion Williams",
+                "price": 152,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Christian Watson",
+                "price": -158,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Christian Watson",
+                "price": 118,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Zavion Thomas",
+                "price": -198,
+                "point": 0.5
+              },
+              {
+                "name": "Under",
+                "description": "Zavion Thomas",
+                "price": 146,
+                "point": 0.5
+              },
+              {
+                "name": "Over",
+                "description": "Luther Burden III",
+                "price": -108,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Luther Burden III",
+                "price": -122,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Kalif Raymond",
+                "price": -128,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Kalif Raymond",
+                "price": -104,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Colston Loveland",
+                "price": -102,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Colston Loveland",
+                "price": -130,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Matthew Golden",
+                "price": 112,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "Matthew Golden",
+                "price": -148,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Rome Odunze",
+                "price": -158,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Rome Odunze",
+                "price": 118,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Josh Jacobs",
+                "price": 144,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Josh Jacobs",
+                "price": -194,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Jonnu Smith",
+                "price": -138,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonnu Smith",
+                "price": 104,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "D'Andre Swift",
+                "price": -102,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "D'Andre Swift",
+                "price": -130,
+                "point": 2.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-23T22:29:32Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Jonnu Smith",
+                "price": -115,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonnu Smith",
+                "price": -115,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Matthew Golden",
+                "price": 105,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "Matthew Golden",
+                "price": -140,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "D'Andre Swift",
+                "price": 110,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "D'Andre Swift",
+                "price": -150,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Luther Burden III",
+                "price": -120,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Luther Burden III",
+                "price": -111,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Josh Jacobs",
+                "price": -150,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Josh Jacobs",
+                "price": 110,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Christian Watson",
+                "price": 125,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "Christian Watson",
+                "price": -165,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Kalif Raymond",
+                "price": -125,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Kalif Raymond",
+                "price": -105,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Chris Brooks",
+                "price": -135,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Chris Brooks",
+                "price": 100,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Kyle Monangai",
+                "price": -235,
+                "point": 0.5
+              },
+              {
+                "name": "Under",
+                "description": "Kyle Monangai",
+                "price": 175,
+                "point": 0.5
+              },
+              {
+                "name": "Over",
+                "description": "Savion Williams",
+                "price": 120,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Savion Williams",
+                "price": -160,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Rome Odunze",
+                "price": -175,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Rome Odunze",
+                "price": 130,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Zavion Thomas",
+                "price": -190,
+                "point": 0.5
+              },
+              {
+                "name": "Under",
+                "description": "Zavion Thomas",
+                "price": 140,
+                "point": 0.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-23T22:29:32Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Josh Jacobs",
+                "price": -135,
+                "point": 15.5
+              },
+              {
+                "name": "Under",
+                "description": "Josh Jacobs",
+                "price": 100,
+                "point": 15.5
+              },
+              {
+                "name": "Over",
+                "description": "D'Andre Swift",
+                "price": -140,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "D'Andre Swift",
+                "price": 105,
+                "point": 11.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-23T22:30:28Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Jonnu Smith",
+                "price": -127,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "D'Andre Swift",
+                "price": 108,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Savion Williams",
+                "price": 118,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Kalif Raymond",
+                "price": -155,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Luther Burden III",
+                "price": -112,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Matthew Golden",
+                "price": 120,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Colston Loveland",
+                "price": -104,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Kyle Monangai",
+                "price": 155,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Rome Odunze",
+                "price": 130,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Josh Jacobs",
+                "price": 130,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Christian Watson",
+                "price": -150,
+                "point": 4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "markets": [
+          {
+            "key": "player_receptions",
+            "last_update": "2026-12-23T22:29:42Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Chris Brooks",
+                "price": -130,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Chris Brooks",
+                "price": 100,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Christian Watson",
+                "price": -145,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Christian Watson",
+                "price": 110,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Colston Loveland",
+                "price": -110,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Colston Loveland",
+                "price": -120,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "D'Andre Swift",
+                "price": 105,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "D'Andre Swift",
+                "price": -135,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Jonnu Smith",
+                "price": -125,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Jonnu Smith",
+                "price": -105,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Josh Jacobs",
+                "price": -170,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Josh Jacobs",
+                "price": 130,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Kalif Raymond",
+                "price": -130,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "description": "Kalif Raymond",
+                "price": 100,
+                "point": 2.5
+              },
+              {
+                "name": "Over",
+                "description": "Kyle Monangai",
+                "price": 165,
+                "point": 1.5
+              },
+              {
+                "name": "Under",
+                "description": "Kyle Monangai",
+                "price": -220,
+                "point": 1.5
+              },
+              {
+                "name": "Over",
+                "description": "Luther Burden III",
+                "price": -120,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Luther Burden III",
+                "price": -110,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "Matthew Golden",
+                "price": 120,
+                "point": 5.5
+              },
+              {
+                "name": "Under",
+                "description": "Matthew Golden",
+                "price": -160,
+                "point": 5.5
+              },
+              {
+                "name": "Over",
+                "description": "Rome Odunze",
+                "price": -160,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Rome Odunze",
+                "price": 120,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Savion Williams",
+                "price": 120,
+                "point": 3.5
+              },
+              {
+                "name": "Under",
+                "description": "Savion Williams",
+                "price": -160,
+                "point": 3.5
+              },
+              {
+                "name": "Over",
+                "description": "Zavion Thomas",
+                "price": -215,
+                "point": 0.5
+              },
+              {
+                "name": "Under",
+                "description": "Zavion Thomas",
+                "price": 160,
+                "point": 0.5
+              }
+            ]
+          },
+          {
+            "key": "player_rush_attempts",
+            "last_update": "2026-12-23T22:29:42Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "description": "Caleb Williams",
+                "price": 120,
+                "point": 4.5
+              },
+              {
+                "name": "Under",
+                "description": "Caleb Williams",
+                "price": -160,
+                "point": 4.5
+              },
+              {
+                "name": "Over",
+                "description": "D'Andre Swift",
+                "price": -130,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "D'Andre Swift",
+                "price": 100,
+                "point": 11.5
+              },
+              {
+                "name": "Over",
+                "description": "Josh Jacobs",
+                "price": -130,
+                "point": 15.5
+              },
+              {
+                "name": "Under",
+                "description": "Josh Jacobs",
+                "price": 100,
+                "point": 15.5
+              },
+              {
+                "name": "Over",
+                "description": "Kyle Monangai",
+                "price": 105,
+                "point": 11.5
+              },
+              {
+                "name": "Under",
+                "description": "Kyle Monangai",
+                "price": -135,
+                "point": 11.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
